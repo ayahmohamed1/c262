@@ -92,8 +92,8 @@ export const INVITATION_DATA = {
     title: "LOCATION",
     venueName: "New Down Town Halls",
     hotelName: "Velora Wedding Hall",
-    googleMapsUrl: "https://www.google.com/maps/search/?api=1&query=Velora+Wedding+Hall+New+Down+Town+Halls",
-    mapEmbedIframe: "https://maps.google.com/maps?q=Velora+Wedding+Hall+New+Down+Town+Halls&t=&z=15&ie=UTF8&iwloc=&output=embed"
+    googleMapsUrl: "https://www.google.com/maps/search/?api=1&query=31.15888%2C29.931679",
+    mapEmbedIframe: "https://maps.google.com/maps?q=31.15888%2C29.931679&t=&z=15&ie=UTF8&iwloc=&output=embed"
   },
 
   // تأكيد الحضور ورسائل التهنئة للعروسين (RSVP)
